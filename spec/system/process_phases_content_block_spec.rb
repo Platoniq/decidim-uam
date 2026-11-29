@@ -7,7 +7,7 @@ describe "Process phases content block" do
   let(:process) do
     create(
       :participatory_process,
-      organization: organization,
+      organization:,
       title: { en: "Test process" },
       slug: "test-process"
     )
@@ -40,7 +40,7 @@ describe "Process phases content block" do
     before do
       create(
         :content_block,
-        organization: organization,
+        organization:,
         scope_name: :participatory_process_homepage,
         scoped_resource_id: process.id,
         manifest_name: :process_phases,
